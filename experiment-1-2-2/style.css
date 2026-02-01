@@ -1,0 +1,12 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 30px;
+}
+
+#products div {
+  background: #f1f1f1;
+  margin: 10px auto;
+  padding: 10px;
+  width: 200px;
+}

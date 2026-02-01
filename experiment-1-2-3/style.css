@@ -1,0 +1,10 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 30px;
+}
+
+svg {
+  border: 2px dashed #aaa;
+  margin-top: 20px;
+}

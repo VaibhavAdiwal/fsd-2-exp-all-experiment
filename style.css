@@ -1,0 +1,18 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  text-align: center;
+  padding: 40px;
+}
+
+a {
+  display: block;
+  margin: 15px auto;
+  padding: 15px;
+  width: 70%;
+  background: white;
+  text-decoration: none;
+  color: black;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
